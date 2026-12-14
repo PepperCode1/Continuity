@@ -54,7 +54,7 @@ public class ContinuityConfigScreen extends Screen {
 	@Override
 	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a) {
 		super.extractRenderState(graphics, mouseX, mouseY, a);
-		graphics.centeredText(font, title, width / 2, 30, 0xFFFFFF);
+		graphics.centeredText(font, title, width / 2, 30, 0xFFFFFFFF);
 	}
 
 	@Override
