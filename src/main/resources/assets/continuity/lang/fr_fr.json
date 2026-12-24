@@ -1,9 +1,13 @@
 {
-  "options.continuity.title": "Paramètres de Continuity",
-  "options.continuity.connected_textures": "Textures Connectées",
-  "options.continuity.connected_textures.tooltip": "Active ou désactive les textures connectées des blocs.",
+  "options.continuity.title": "Configuration de Continuity",
+  "options.continuity.connected_textures": "Textures connectées",
+  "options.continuity.connected_textures.tooltip": "Activer ou désactiver les textures connectées pour les blocs.",
   "options.continuity.emissive_textures": "Textures Émissives",
-  "options.continuity.emissive_textures.tooltip": "Active ou désactive les textures émissives des modèles de blocs et d'objets.",
-  "options.continuity.custom_block_layers": "Couches Personnalisées",
-  "options.continuity.custom_block_layers.tooltip": "Active ou désactive les couches de blocs personnalisées"
+  "options.continuity.emissive_textures.tooltip": "Activer ou désactiver les textures émissives des modèles de blocs et d'objets.",
+  "options.continuity.custom_block_layers": "Couches de Blocs Personnalisées",
+  "options.continuity.custom_block_layers.tooltip": "Activer ou désactiver les couches de blocs personnalisées.",
+  "resourcePack.continuity.default.name": "Textures connectées par défaut",
+  "resourcePack.continuity.default.description": "Verre, grès, bibliothèque",
+  "resourcePack.continuity.glass_pane_culling_fix.name": "Correction de la suppression sélective des vitres",
+  "resourcePack.continuity.glass_pane_culling_fix.description": "Suppression des faces situées entre des vitres"
 }
